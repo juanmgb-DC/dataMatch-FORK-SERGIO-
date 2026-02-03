@@ -74,4 +74,5 @@ class Data:
 
 
 data = Data(1,[11,2003])
+data2 = Data(1,[12,2007])
 print(data.aCadea())
